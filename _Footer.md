@@ -11,10 +11,9 @@ Implementar en lenguaje C el algoritmo de Huffman para la comprensión de la inf
 Para el desarrollo de este proyecto se realizarán los siguientes objetivos específicos:
 1. Implementar una estructura de datos de un árbol binario, así como sus operaciones básicas como:
 borrar,insertar y realizar recorridos en profundidad.
-2. Usar la estructura de árbol binario para la compresión de información de archivos de texto plano.
-3. Implementar las funciones de escritura y lectura de textos binarios en lenguaje C.
+2. Usar la estructura de árbol binario para la compresión de información de frases.
 
-**IMPLEMENTACIÓN DEL CÓDIGO DE HUFFMAN**
+**IMPLEMENTACIÓN DEL ALGORITMO DE HUFFMAN**
 
 El código consta de diferentes parte, a continuación las vamos a describir:
 
